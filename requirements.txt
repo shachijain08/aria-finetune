@@ -1,0 +1,12 @@
+torch
+transformers
+accelerate
+datasets
+numpy
+tqdm
+tensorboard
+miditoolkit
+pretty_midi
+
+# Aria tokenizer + MIDI tooling (Python >= 3.11). Install from source:
+#   pip install ./vendor/aria-utils
