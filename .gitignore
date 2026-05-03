@@ -63,12 +63,8 @@ logs/
 **/.cache/huggingface/
 hf_cache/
 
-# Model artifacts
-models/
+# Model artifacts (keep only lightweight docs)
+models/**
 !models/
 !models/README.txt
 !models/.gitkeep
-models/**/checkpoint-*/
-models/**/pytorch_model*.bin
-models/**/model.safetensors
-models/**/*.safetensors
